@@ -1,66 +1,66 @@
 
 // // //Exercise 1
-// // let num = 5;
-// // if(num == 0){
-// //     console.log("The number is 'ZERO'")
-// // }else if(num < 0 ){
-// //     console.log("The number is 'Negative'")
-// // }else{
-// //     console.log("The number is 'Positive'")
-// // }
+ let num = 5;
+ if(num == 0){
+    console.log("The number is 'ZERO'")
+ }else if(num < 0 ){
+    console.log("The number is 'Negative'")
+ }else{
+    console.log("The number is 'Positive'")
+ }
 
 // // //Exercise 2
-// // let digit = 10;
-// // for(i=1 ; i<=10; i++){
-// //     console.log( digit*i)
-// // }
+ let digit = 10;
+ for(i=1 ; i<=10; i++){
+    console.log( digit*i)
+ }
 
 // // //Exercise 3
-// // for(i=1;i<=20;i++){
-// //     if(i % 2 == 0 ){
-// //         console.log(i)
-// //     }
-// // }
+ for(i=1;i<=20;i++){
+  if(i % 2 == 0 ){
+       console.log(i)
+     }
+ }
 
 // // //exercise 4
-// // let num1 = 1234;
-// // let sum = 0;
+let num1 = 1234;
+let sum = 0;
 
-// // do {
-// //     let digit = num1 % 10;
-// //     sum = sum + digit;
-// //     num1 = (num1 - digit) / 10;
-// // } while (num1 > 0);
+ do {
+    let digit = num1 % 10;
+     sum = sum + digit;
+     num1 = (num1 - digit) / 10;
+} while (num1 > 0);
 
-// // console.log("Sum of digits:", sum);
+ console.log("Sum of digits:", sum);
 
 // // exercise 5 : FizzBuzz
-// for (let i = 1; i <= 50; i++) {
-//     if (i % 3 === 0 && i % 5 === 0) {
-//         console.log("FizzBuzz");
-//     } else if (i % 3 === 0) {
-//         console.log("Fizz");
-//     } else if (i % 5 === 0) {
-//         console.log("Buzz");
-//     } else {
-//         console.log(i);
-//     }
-// }
+for (let i = 1; i <= 50; i++) {
+    if (i % 3 === 0 && i % 5 === 0) {
+         console.log("FizzBuzz");
+    } else if (i % 3 === 0) {
+        console.log("Fizz");
+   } else if (i % 5 === 0) {
+       console.log("Buzz");
+  } else {
+       console.log(i);
+   }
+}
 
 // //exercise 6 : prime number
-// let num = 17;
-// let isPrime = true;
+let num = 17;
+ let isPrime = true;
 
-// if (num <= 1) {
-//     isPrime = false;
-// } else {
-//     for (let i = 2; i < num; i++) {
-//         if (num % i === 0) {
-//             isPrime = false;
-//             break;
-//         }
-//     }
-// }
+if (num <= 1) {
+    isPrime = false;
+} else {
+    for (let i = 2; i < num; i++) {
+        if (num % i === 0) {
+            isPrime = false;
+            break;
+        }
+    }
+}
 
 // if (isPrime) {
 //     console.log(num + " is a prime number.");
